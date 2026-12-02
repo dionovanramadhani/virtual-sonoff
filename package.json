@@ -1,0 +1,12 @@
+{
+  "name": "virtual-sonoff",
+  "version": "1.0.0",
+  "description": "Virtual Sonoff/Tasmota device simulator over MQTT for qbit-laundry-api",
+  "main": "index.js",
+  "type": "commonjs",
+  "bin": { "virtual-sonoff": "index.js" },
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "dependencies": { "mqtt": "^5.13.1" }
+}
